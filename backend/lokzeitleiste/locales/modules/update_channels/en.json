@@ -1,0 +1,16 @@
+{
+  "text_9ef3bb5bdc11": "Update channel",
+  "text_c8d163037a60": "Stable",
+  "text_98f182369f7a": "Prerelease",
+  "text_c0a91c996d37": "Test",
+  "text_d6c37d7515bb": "Apply channel",
+  "text_edd753d7fd01": "Stable is the default. Test and prerelease versions may contain bugs. Switching channels never installs an older version or deletes data.",
+  "text_3189e866f253": "Published in the selected channel",
+  "text_b6cf0d99619b": "No version has been published in this channel yet.",
+  "text_c25a580b7f8b": "Stable release history",
+  "text_c9a8da5da9d3": "Changes in the installed version and its predecessors",
+  "text_eeb234353fa3": "No stable release has been retrieved yet.",
+  "text_d34c1f0e3450": "No newer version is available in the selected channel.",
+  "text_4ff3ca6b50c6": "Open Updates, the last tile. Choose Stable, Prerelease or Test and Apply channel. Stable is the default. Update checks your selected channel immediately. Newer verified packages download automatically; Android requires your installation confirmation. Finish GPS recording first. Switching to Stable may require waiting for a higher stable version; downgrades are not performed. Stable history is separate from the changes in your installed version. Retrieved notes remain available offline.",
+  "text_39af725bec0a": "Three update channels with manual promotion from test through prerelease to stable; verified APKs are promoted unchanged."
+}

@@ -281,6 +281,10 @@ class TfPortalActivity : ComponentActivity() {
                     reply(proxy,request,true,JSONObject())
                 }
                 "updates.status" -> reply(proxy,request,true,updater.status())
+                "updates.channel" -> {
+                    require(Uri.parse(web.url).path=="/tf/updates")
+                    updater.selectChannel(request.getString("channel"));updater.check(false,true);reply(proxy,request,true,updater.status())
+                }
                 "updates.check" -> {
                     require(Uri.parse(web.url).path=="/tf/updates")
                     updater.check(true);reply(proxy,request,true,updater.status())

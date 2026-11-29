@@ -13,7 +13,7 @@
 /* Zugfahrtdetails: Angaben links, Zeiten und Eintragen rechts. */
 /* GPS: Android-Kartenkacheln, Dienstzeitraum über Mitternacht, Gesamtzeit seit Abfahrt. */
 /* PDF-Downloads: Dateiname und Endung erhalten. Android-Updates: öffentliche RailSoftware-Releases. Monatsliste: dynamische Tabellenbreite. Gemeinsamer Hilfekatalog für alle TF-Module. Internationaler Bremszettel: editierbare Vorschläge bei DE/G in Spalte 1. */
-window.TfHelpRevision="2026-11-27";
+window.TfHelpRevision="2026-11-29";
 window.TfHelpPages=globalThis.CtlText.restore([{"id": "dienstplan", "title": "{{coordination.text_b3d95af9d0b9}}", "short": "{{coordination.text_852308fc34ca}}", "group": "{{coordination.text_b6ab569e0eec}}", "path": "/tf/dienstplan", "aliases": [], "sections": [{"title": "{{coordination.text_b6ab569e0eec}}", "paragraphs": ["{{roster_latest.text_4d03796178c1}}"], "steps": []},{"title": "{{roster_pauses.text_cfccd6045601}}", "paragraphs": ["{{roster_pauses.text_1f09c99ca653}}"], "steps": []},{"title": "{{roster_proposal.text_5c1c93ed3826}}", "paragraphs": ["{{roster_proposal.text_5f28db9a6f5d}}"], "steps": []},{"title": "{{coordination.text_b3d95af9d0b9}}", "paragraphs": ["{{coordination.text_a309f1ce4d74}}", "{{coordination.text_62dd936a2c8e}}"], "steps": []}]},
   {
     "id": "la-anweisungen",
@@ -212,6 +212,7 @@ window.TfHelpPages=globalThis.CtlText.restore([{"id": "dienstplan", "title": "{{
           "{{field_navigation.text_6c83f129717f}}",
           "{{portal_updates.text_47c500af7794}}",
           "{{release_history.text_65d04e528ff1}}",
+          "{{update_channels.text_4ff3ca6b50c6}}",
           "{{version_scheme.text_44b61532d8b9}}"
         ],
         "steps": [

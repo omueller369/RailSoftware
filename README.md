@@ -1,4 +1,6 @@
-# LokZeitleiste v0.28.32
+# LokZeitleiste v0.28.33
+
+**0.28.33 / Android 0.28.33.40:** Drei getrennte Android-Updatekanäle: Test, Vorabversion und Stabil. Test wird automatisch veröffentlicht, die beiden Freigaben erfolgen manuell mit unveränderter geprüfter APK. Die App verwendet standardmäßig Stabil, bietet eine ausdrückliche Kanalwahl und führt stabile Hinweise getrennt von den lokalen Änderungen. Alte Test-Releases bleiben erhalten. Einrichtung, Freigabebefehle und Grenzen: [Versionen freigeben](docs/RELEASE-CHANNELS.md).
 
 **0.28.32 / Android 0.28.32.39:** Die lokale Versionshistorie im Updates-Modul ist bis zum aktuellen Stand ergänzt, in DE/PL/EN übersetzt und auch offline verfügbar. Übersetzungscompiler und Android-Build prüfen den Eintrag der aktuellen Version. Updates bleibt auch bei später ergänzten Modulen die letzte Android-Kachel; im Web bleibt sie ausgeblendet.
 

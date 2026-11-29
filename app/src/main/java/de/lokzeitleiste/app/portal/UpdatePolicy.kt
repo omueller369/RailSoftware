@@ -3,6 +3,17 @@ package de.lokzeitleiste.app.portal
 import java.net.URI
 object UpdatePolicy {
     const val RELEASES_URL = "https://api.github.com/repos/omueller369/RailSoftware/releases?per_page=20"
+    val channels = setOf("stable", "prerelease", "test")
+    fun channelUrl(channel:String):String {
+        require(channel in channels)
+        return "https://github.com/omueller369/RailSoftware/releases/download/updates-$channel/update.json"
+    }
+    fun channelCandidate(selected:String, declared:String, code:Int, installed:Int):Boolean =
+        selected in channels && selected == declared && code > installed
+    fun ownReleaseUrl(value:String):Boolean = runCatching {
+        val uri=URI(value)
+        allowedUrl(value) && uri.host=="github.com" && uri.path.startsWith("/omueller369/RailSoftware/releases/download/") && uri.query==null && uri.fragment==null
+    }.getOrDefault(false)
     fun releaseVersion(tag:String):Int? {
         val match=Regex("android-test-([1-9][0-9]*)").matchEntire(tag)?:return null
         val number=match.groupValues[1].toLongOrNull()?:return null

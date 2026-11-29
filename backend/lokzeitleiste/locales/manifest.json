@@ -869,6 +869,11 @@
     "en": "/locales/train_workspace/en.json",
     "pl": "/locales/train_workspace/pl.json"
   },
+  "update_channels": {
+    "de": "/locales/update_channels/de.json",
+    "en": "/locales/update_channels/en.json",
+    "pl": "/locales/update_channels/pl.json"
+  },
   "version_scheme": {
     "de": "/locales/version_scheme/de.json",
     "en": "/locales/version_scheme/en.json",

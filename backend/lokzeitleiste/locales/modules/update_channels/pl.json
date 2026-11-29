@@ -1,0 +1,16 @@
+{
+  "text_9ef3bb5bdc11": "Kanał aktualizacji",
+  "text_c8d163037a60": "Stabilny",
+  "text_98f182369f7a": "Wersja wstępna",
+  "text_c0a91c996d37": "Testowy",
+  "text_d6c37d7515bb": "Zastosuj kanał",
+  "text_edd753d7fd01": "Domyślny kanał to Stabilny. Wersje testowe i wstępne mogą zawierać błędy. Zmiana kanału nie instaluje starszej wersji ani nie usuwa danych.",
+  "text_3189e866f253": "Opublikowano w wybranym kanale",
+  "text_b6cf0d99619b": "W tym kanale nie opublikowano jeszcze wersji.",
+  "text_c25a580b7f8b": "Historia wersji stabilnych",
+  "text_c9a8da5da9d3": "Zmiany zainstalowanej wersji i jej poprzedników",
+  "text_eeb234353fa3": "Nie pobrano jeszcze stabilnego wydania.",
+  "text_d34c1f0e3450": "Brak nowszej wersji w wybranym kanale.",
+  "text_4ff3ca6b50c6": "Otwórz Aktualizacje jako ostatni kafelek. Wybierz Stabilny, Wersja wstępna lub Testowy i Zastosuj kanał. Domyślny jest Stabilny. Aktualizacja od razu sprawdza wybrany kanał. Aplikacja pobiera nowsze sprawdzone pakiety; Android wymaga potwierdzenia instalacji. Najpierw zakończ nagrywanie GPS. Powrót do Stabilnego może wymagać oczekiwania na wyższy numer wersji. Historia stabilna jest oddzielona od zmian zainstalowanej wersji. Pobrane informacje są dostępne offline.",
+  "text_39af725bec0a": "Trzy kanały aktualizacji z ręcznym zatwierdzaniem od testów przez wersję wstępną do stabilnej; sprawdzone APK pozostają niezmienione."
+}

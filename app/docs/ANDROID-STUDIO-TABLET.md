@@ -479,3 +479,8 @@ Wiederholte identische Importe erzeugen keine Duplikate. Abweichende vorhandene 
 Die Webversion lautet `0.27.0`. Android beginnt mit `0.27.0.0`; weitere Testbuilds erhöhen die vierte Stelle (`0.27.0.1`, `0.27.0.2`, …). Der bisherige Zusatz `-test.<Buildnummer>` entfällt. Die GitHub-Release-Tags bleiben `android-test-<Workflowlauf>`, damit der öffentliche Updatekanal weiter funktioniert. Der interne Android-versionCode steigt unabhängig von der sichtbaren Version weiter. Workflowlauf 38 beginnt bei Testnummer 0; `ANDROID_TEST_RUN_BASE` in `backend/lokzeitleiste/version.py` legt diesen Bezug fest. Lokale Builds verwenden ohne Versionsparameter die Webversion mit `.0`.
 
 Bei der GPS-Synchronisierung werden gewählte Startbahnhöfe mit einem brauchbaren GPS-Punkt und Endbahnhöfe nach abgeschlossener Aufzeichnung mit späteren brauchbaren GPS-Punkten bis ein Kalenderjahr ab dem tatsächlichen Erfassungsdatum in Berliner Zeit verlängert oder neu eingetragen. Hochladen und Wiederholen zählen nicht als neuer Besuch. Freitextorte und Aufzeichnungen ohne brauchbare GPS-Punkte erzeugen keine Ortskenntnis. Längere bestehende Gültigkeiten bleiben erhalten.
+
+
+## Updatekanäle ab 0.28.33.40
+
+In Updates den gewünschten Kanal wählen und Kanal übernehmen anklicken. Stabil ist der Standard; für weitere Tests ausdrücklich Test wählen. Vorabversionen und stabile Versionen werden manuell aus derselben geprüften APK freigegeben. Ein Wechsel installiert niemals eine ältere APK. Signierschlüssel und Paketname bleiben unverändert. Die vollständige Anleitung steht unter [Versionen freigeben](../../docs/RELEASE-CHANNELS.md).

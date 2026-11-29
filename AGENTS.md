@@ -30,6 +30,11 @@
 - GitHub für autorisierte Projektänderungen ausdrücklich verwenden; die bereits erteilte Zustimmung nicht wiederholt erfragen. Änderungen nach erfolgreicher Prüfung in den Testbranch übernehmen.
 - Nach jedem Upload ins Repository beziehungsweise in den Branch im Abschluss einen passenden Linux-Updatebefehl und eine Android-Updateanleitung angeben. Vorhandene Installation berücksichtigen; Android-Daten durch Installation über die bestehende App erhalten.
 
+## Veröffentlichungskanäle
+
+- Test-Releases automatisch, Vorabversion und Stabil nur über die manuelle Aktion `promote` des bestehenden Android-Workflows veröffentlichen. Keine Kanalstufen überspringen und keine geprüfte APK beim Weiterreichen neu bauen.
+- Kanalmetadaten und Ursprungsnachweis gemäß `docs/RELEASE-CHANNELS.md` erhalten. Kein Downgrade und kein Ersetzen unveränderlicher Versions-Releases. Alte Test-Releases nicht löschen. Ohne ausdrückliche Freigabe keine stabile Version aus einem Teststand machen.
+
 ## Führender Streckenkenntnisbestand
 
 - Bestätigte importierte Streckenkenntnis hat gemäß Nutzervorgabe Vorrang vor GPS-Auswertungen. GPS darf den Kenntnisbestand ergänzen und pflegen, aber bestätigte importierte Kenntnisse nicht zurückstufen oder überschreiben. Importvorschau bleibt bis zur ausdrücklichen Bestätigung vorläufig.

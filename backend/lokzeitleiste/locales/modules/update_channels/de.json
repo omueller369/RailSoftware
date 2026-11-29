@@ -1,0 +1,16 @@
+{
+  "text_9ef3bb5bdc11": "Updatekanal",
+  "text_c8d163037a60": "Stabil",
+  "text_98f182369f7a": "Vorabversion",
+  "text_c0a91c996d37": "Test",
+  "text_d6c37d7515bb": "Kanal übernehmen",
+  "text_edd753d7fd01": "Standard ist Stabil. Test und Vorabversion können Fehler enthalten. Ein Kanalwechsel installiert keine ältere Version und löscht keine Daten.",
+  "text_3189e866f253": "Veröffentlicht im gewählten Kanal",
+  "text_b6cf0d99619b": "In diesem Kanal wurde noch keine Version veröffentlicht.",
+  "text_c25a580b7f8b": "Stabile Versionshistorie",
+  "text_c9a8da5da9d3": "Änderungen der installierten Version und ihrer Vorgänger",
+  "text_eeb234353fa3": "Noch keine stabile Freigabe abgerufen.",
+  "text_d34c1f0e3450": "Keine neuere Version im gewählten Kanal verfügbar.",
+  "text_4ff3ca6b50c6": "Öffne Updates als letzte Kachel. Wähle Stabil, Vorabversion oder Test und klicke Kanal übernehmen. Stabil ist voreingestellt. Update prüft sofort Deinen gewählten Kanal. Die App lädt neuere geprüfte Pakete automatisch herunter; Android verlangt Deine Installationsbestätigung. Beende vorher Deine GPS-Aufzeichnung. Ein Wechsel zu Stabil kann auf eine höhere stabile Versionsnummer warten; es gibt kein Zurücksetzen. Die stabile Historie ist getrennt von den Änderungen Deiner installierten Version. Bereits abgerufene Hinweise bleiben offline verfügbar.",
+  "text_39af725bec0a": "Drei Updatekanäle mit manueller Freigabe von Test über Vorabversion zu Stabil; geprüfte APKs werden unverändert weitergereicht."
+}
